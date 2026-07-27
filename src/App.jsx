@@ -1,27 +1,34 @@
 import React from 'react';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import Projects from './components/Projects';
-import About from './components/About';
-import Contact from './components/Contact';
-import KineticMarquee from './components/KineticMarquee';
+import Navbar              from './components/Navbar';
+import Hero                from './components/Hero';
+import About               from './components/About';
+import EngineeringPhilosophy from './components/EngineeringPhilosophy';
+import Timeline            from './components/Timeline';
+import EngineeringStack    from './components/EngineeringStack';
+import Projects            from './components/Projects';
+import Achievements        from './components/Achievements';
+import Certifications      from './components/Certifications';
+import ResumeCTA           from './components/ResumeCTA';
+import Contact             from './components/Contact';
+import Footer              from './components/Footer';
 
 function App() {
   return (
-    <div className="min-h-screen bg-black text-white selection:bg-neon-green/30 selection:text-white cursor-none">
-      <div className="fixed inset-0 z-[-1] pointer-events-none">
-        <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 brightness-100 contrast-150 mix-blend-overlay"></div>
-      </div>
-
+    <div style={{ background: '#F8F5F1', color: '#111111', minHeight: '100vh' }}>
       <Navbar />
-
-      <main className="relative z-10">
+      <main>
         <Hero />
         <About />
-        <KineticMarquee />
+        <EngineeringPhilosophy />
+        <Timeline />
+        <EngineeringStack />
         <Projects />
+        <Achievements />
+        <Certifications />
+        <ResumeCTA />
         <Contact />
       </main>
+      <Footer />
     </div>
   );
 }
