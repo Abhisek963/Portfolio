@@ -33,7 +33,7 @@ const ACHIEVEMENTS = [
   {
     period:  'Current',
     title:   'Academic Excellence',
-    context: 'Maintaining a CGPA of 8.08 in B.Tech Computer Science while building production-grade projects.',
+    context: 'Maintaining a CGPA of 8.08 in 4th Year B.Tech Computer Science & Engineering while building production-grade projects.',
     type:    'Academic',
   },
 ];
@@ -60,7 +60,7 @@ const Achievements = () => {
 
           {/* Achievement grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-0">
-            {ACHIEVEMENTS.map(({ period, title, context, type, image, isPlaceholder }, i) => (
+            {ACHIEVEMENTS.map(({ period, title, context, type, image }, i) => (
               <motion.div
                 key={title}
                 {...inView(i * 0.08)}
@@ -68,7 +68,6 @@ const Achievements = () => {
                   borderTop: '1px solid #DDD6CE',
                   borderRight: i % 2 === 0 ? '1px solid #DDD6CE' : 'none',
                   padding: '36px 32px',
-                  opacity: isPlaceholder ? 0.45 : 1,
                   display: 'flex',
                   flexDirection: 'column',
                   justifyContent: 'space-between',

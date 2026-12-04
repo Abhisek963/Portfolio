@@ -117,6 +117,16 @@ export const S_ENGINEERING_MINDSET = [
   '    improve(iteratively)',
 ];
 
+/** Snippet 16 — Data & Analytical Thinking (Data Analytics projects) */
+export const S_DATA_ANALYTICS = [
+  'def analytics_pipeline(dataset):',
+  '    ingest(raw_data)',
+  '    clean(anomalies)',
+  '    query_sql(metrics)',
+  '    model_dax(measures)',
+  '    visualize(insights)',
+];
+
 /** Snippet 09 — Minimal Craftsmanship (Contact) */
 export const S_CRAFTSMANSHIP = [
   'def craft():',

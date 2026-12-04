@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-/* ─── Your 15 exact snippets ────────────────────────────────────────────── */
+/* ─── Your 16 snippets ──────────────────────────────────────────────────── */
 const SNIPPETS = [
   {
     id: 1,
@@ -218,6 +218,20 @@ const SNIPPETS = [
       '    improve(iteratively)',
     ],
   },
+  {
+    id: 16,
+    filename: 'analytics_pipeline.py',
+    theme: 'Data & Analytical Workflow',
+    lang: 'python',
+    raw: [
+      'def analytics_pipeline(dataset):',
+      '    ingest(raw_data)',
+      '    clean(anomalies)',
+      '    query_sql(metrics)',
+      '    model_dax(measures)',
+      '    visualize(insights)',
+    ],
+  },
 ];
 
 /* ─── Keyword sets per language ─────────────────────────────────────────── */
@@ -276,8 +290,8 @@ const CodeLine = ({ raw, lang, lineNum }) => {
 };
 
 /* ─── HeroCodeBlock ─────────────────────────────────────────────────────── */
-const HeroCodeBlock = () => {
-  const [activeIdx, setActiveIdx] = useState(9);   // default: Snippet 10 — Builder's Philosophy
+const HeroCodeBlock = ({ activeRole = 'all' }) => {
+  const [activeIdx, setActiveIdx] = useState(() => (activeRole === 'data' ? SNIPPETS.length - 1 : 9));
   const [autoPlay,  setAutoPlay]  = useState(true);
   const snippet = SNIPPETS[activeIdx];
 

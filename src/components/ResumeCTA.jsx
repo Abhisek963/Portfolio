@@ -35,8 +35,8 @@ const ResumeCTA = () => (
           <em style={{ fontStyle: 'italic', color: '#B96A3C' }}>my work?</em>
         </motion.h2>
 
-        <motion.p {...inView(0.12)} style={{ fontFamily: "'Inter', sans-serif", fontSize: '18px', lineHeight: 1.7, color: '#666666', maxWidth: '520px', marginBottom: '48px' }}>
-          Download my resume to learn more about my technical background, projects, and experience.
+        <motion.p {...inView(0.12)} style={{ fontFamily: "'Inter', sans-serif", fontSize: '18px', lineHeight: 1.7, color: '#666666', maxWidth: '560px', marginBottom: '48px' }}>
+          Download my resume to learn more about my Fourth-Year B.Tech CSE background, full-stack &amp; AI systems, and Data Analytics / BI projects.
         </motion.p>
 
         {/* Thin rule */}

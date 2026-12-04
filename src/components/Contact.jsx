@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import CodeAnnotation, { S_CRAFTSMANSHIP } from './CodeAnnotation';
+import { useRole } from '../context/RoleContext';
 
 const inView = (delay = 0) => ({
   initial: { opacity: 0, y: 24 },
@@ -15,7 +16,17 @@ const SOCIALS = [
   { label: 'Resume', href: '/resume.pdf', newTab: true },
 ];
 
-const Contact = () => (
+const AVAILABILITY_BY_ROLE = {
+  all: 'Based in India · Available for remote and on-site Software Engineering, AI & Data Analytics opportunities.',
+  swe: 'Based in India · Available for remote and on-site Software Engineering & AI opportunities.',
+  data: 'Based in India · Available for remote and on-site Data Analytics & Business Intelligence opportunities.',
+};
+
+const Contact = () => {
+  const { role } = useRole();
+  const availability = AVAILABILITY_BY_ROLE[role] || AVAILABILITY_BY_ROLE.all;
+
+  return (
   <section
     id="contact"
     aria-label="Contact Abhisek Singh"
@@ -122,12 +133,13 @@ const Contact = () => (
         {/* Professional closing statement */}
         <motion.div {...inView(0.5)} style={{ borderTop: '1px solid #EAE5DF', paddingTop: '32px' }}>
           <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '14px', color: '#999', lineHeight: 1.7 }}>
-            Based in India · Available for remote and on-site Software Engineering &amp; AI opportunities.
+            {availability}
           </p>
         </motion.div>
       </div>
     </div>
   </section>
-);
+  );
+};
 
 export default Contact;
